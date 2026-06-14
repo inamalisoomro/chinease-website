@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Serif+SC:wght@200..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif-display: "Playfair Display", serif;
+  --font-serif-cn: "Noto Serif SC", serif;
+  --font-mono: "Space Mono", monospace;
+
+  /* Custom palette matching 'Dynasty in Motion' design vision */
+  --color-ink-black: #0C0A08;
+  --color-rich-charcoal: #1A1612;
+  --color-imperial-gold: #C9A84C;
+  --color-imperial-gold-hover: #E5C36B;
+  --color-jade-green: #2D6A4F;
+  --color-warm-cream: #F5EDD8;
+  --color-antique-ivory: #A89070;
+  --color-crimson-red: #C0392B;
+}
+
+/* Animations for immersive atmosphere */
+@keyframes sway {
+  0%, 100% { transform: rotate(-2.5deg); }
+  50% { transform: rotate(2.5deg); }
+}
+
+.lantern-sway {
+  transform-origin: top center;
+  animation: sway 6s ease-in-out infinite alternate;
+}
+
+@keyframes steam-rise {
+  0% {
+    transform: translateY(10px) scale(0.85);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.15;
+  }
+  50% {
+    transform: translateY(-10px) translateX(2px) scale(1.1);
+    opacity: 0.2;
+  }
+  80% {
+    opacity: 0.05;
+  }
+  100% {
+    transform: translateY(-35px) translateX(-2px) scale(1.35);
+    opacity: 0;
+  }
+}
+
+.steam-particle {
+  animation: steam-rise 4s ease-in-out infinite;
+}
+
+/* Custom scrollbars for menu explorer */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #0C0A08;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #C9A84C;
+  border-radius: 4px;
+}
+
+/* Infinite automatic horizontal loop for customer reviews */
+@keyframes marquee-scroll {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 45s linear infinite;
+}
+
+/* Float bob animation for steps and special stamps */
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.animate-bob {
+  animation: bob 4s ease-in-out infinite;
+}
+
+/* Custom typography settings */
+.text-display-hero {
+  font-family: var(--font-serif-display);
+  font-weight: 700;
+  font-style: italic;
+  font-size: clamp(3rem, 7vw, 6.5rem);
+  line-height: 1;
+}
+
+.chinese-stamp {
+  font-family: var(--font-serif-cn);
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+

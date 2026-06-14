@@ -1,0 +1,6 @@
+{
+  "name": "Green Tea Chinese Restaurant",
+  "description": "Full premium website redesign for Green Tea Chinese Restaurant in Port Richey, FL, featuring immersive animations, an interactive menu explorer, custom order checkout simulators, and authentic local heritage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
